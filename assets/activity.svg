@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="552" viewBox="0 0 900 552" font-family="Arial, Helvetica, sans-serif">
+<title>Top ten repositories by authored commits, 21 September to 21 December 2026</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#181c36"/><stop offset="1" stop-color="#0b101d"/></linearGradient>
+<pattern id="grid" width="8" height="16" patternUnits="userSpaceOnUse"><rect width="2" height="16" fill="#12172a"/></pattern>
+</defs>
+<rect width="900" height="552" rx="20" fill="url(#bg)"/>
+<g fill="#f3f5ff">
+<text x="34" y="40" fill="#70efd0" font-family="monospace" font-size="16" letter-spacing="2">0x1ad2 / COMMIT LOG</text>
+<text x="865" y="40" text-anchor="end" font-size="17" fill="#bcc5df">21 Sep — 21 Dec 2026</text>
+<text x="32" y="91" font-size="36" font-weight="bold">1,957 commits across 32 repos</text>
+<text x="865" y="89" text-anchor="end" fill="#bcc5df" font-size="16" font-family="monospace">TOP 10</text>
+<path d="M34 115H866" stroke="#38415c"/>
+<text x="34" y="154" fill="#9ba8c9" font-size="16" font-family="monospace">01</text>
+<text x="80" y="154" font-size="20" font-weight="bold">Crow</text>
+<rect x="320" y="139" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="139" width="464.0" height="16" rx="4" fill="#70efd0"/>
+<rect x="320" y="139" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="154" text-anchor="end" font-size="21" font-family="monospace" fill="#70efd0">631</text>
+<text x="34" y="195" fill="#9ba8c9" font-size="16" font-family="monospace">02</text>
+<text x="80" y="195" font-size="20" font-weight="bold">Developer dashboard</text>
+<rect x="320" y="180" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="180" width="227.2" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="180" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="195" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">309</text>
+<text x="34" y="236" fill="#9ba8c9" font-size="16" font-family="monospace">03</text>
+<text x="80" y="236" font-size="20" font-weight="bold">Price comparison</text>
+<rect x="320" y="221" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="221" width="158.1" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="221" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="236" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">215</text>
+<text x="34" y="277" fill="#9ba8c9" font-size="16" font-family="monospace">04</text>
+<text x="80" y="277" font-size="20" font-weight="bold">World simulation</text>
+<rect x="320" y="262" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="262" width="80.2" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="262" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="277" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">109</text>
+<text x="34" y="318" fill="#9ba8c9" font-size="16" font-family="monospace">05</text>
+<text x="80" y="318" font-size="20" font-weight="bold">Automation tools</text>
+<rect x="320" y="303" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="303" width="62.5" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="303" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="318" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">85</text>
+<text x="34" y="359" fill="#9ba8c9" font-size="16" font-family="monospace">06</text>
+<text x="80" y="359" font-size="20" font-weight="bold">Action RPG</text>
+<rect x="320" y="344" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="344" width="47.8" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="344" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="359" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">65</text>
+<text x="34" y="400" fill="#9ba8c9" font-size="16" font-family="monospace">07</text>
+<text x="80" y="400" font-size="20" font-weight="bold">Device mirroring</text>
+<rect x="320" y="385" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="385" width="41.2" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="385" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="400" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">56</text>
+<text x="34" y="441" fill="#9ba8c9" font-size="16" font-family="monospace">08</text>
+<text x="80" y="441" font-size="20" font-weight="bold">Flight simulator</text>
+<rect x="320" y="426" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="426" width="38.2" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="426" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="441" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">52</text>
+<text x="34" y="482" fill="#9ba8c9" font-size="16" font-family="monospace">09</text>
+<text x="80" y="482" font-size="20" font-weight="bold">Wavr</text>
+<rect x="320" y="467" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="467" width="35.3" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="467" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="482" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">48</text>
+<text x="34" y="523" fill="#9ba8c9" font-size="16" font-family="monospace">10</text>
+<text x="80" y="523" font-size="20" font-weight="bold">KITE Interactive</text>
+<rect x="320" y="508" width="464" height="16" rx="4" fill="#293049"/>
+<rect x="320" y="508" width="33.1" height="16" rx="4" fill="#ae9afa"/>
+<rect x="320" y="508" width="464" height="16" fill="url(#grid)"/>
+<text x="865" y="523" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">45</text>
+</g></svg>

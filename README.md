@@ -1,10 +1,19 @@
-# Hey, I'm Dennis
+# Hey, I’m Dennis Bruijn
 
-Software engineering consultant and founder of [KITE Interactive](https://www.kite-interactive.online). I build across the stack with AI agents in the loop.
+I’m a software engineering consultant and founder of [KITE Interactive](https://www.kite-interactive.online). I build tools for developers, apps for musicians and collectors, and the occasional flight simulator. I work with AI agents across Swift, Metal and TypeScript.
 
-I combine solid engineering fundamentals with agent-driven workflows and pick the language for the problem, from Swift and Metal on the Mac to React, Node.js and Postgres on the web. Below is what I've been building.
+[Personal site](https://www.0x1ad2.dev) · [LinkedIn](https://www.linkedin.com/in/dbbruijn) · [Work with me](https://www.0x1ad2.dev/contact)
 
-## Projects
+## Where my commits went
+
+**Crow** took about a third of my commits over these three months. It turns a phone camera into a price guide for trading cards, from Pokémon to Magic.
+
+![Top repositories by commits from 21 September to 21 December 2026. Crow 631, developer dashboard 309, price comparison 215, world simulation 109, automation tools 85, action RPG 65, device mirroring 56, flight simulator 52, Wavr 48, KITE Interactive 45. Total of 1,957 commits across 32 repositories.](assets/activity.svg)
+
+Much of my work is **closed source**, so I’ve described some projects by what they do. This three-month snapshot counts commits I authored on the default branches of my personal repositories.
+
+<details>
+<summary><strong>Explore 16 projects</strong> · Apps, developer tools, music and the web</summary>
 
 | | Project | Description |
 |:-:|---|---|
@@ -25,12 +34,4 @@ I combine solid engineering fundamentals with agent-driven workflows and pick th
 | <img src="assets/kite-website/icon.png" width="40" height="40" alt="KITE Interactive website icon"> | <a href="https://www.kite-interactive.online"><b>🪁 KITE Interactive website</b></a> | KITE Interactive — company website told as a scroll-driven WebGPU film, with CRT shaders and page curls |
 | <img src="assets/0x1ad2-dev/icon.png" width="40" height="40" alt="0x1ad2.dev icon"> | <a href="https://www.0x1ad2.dev"><b>🌈 0x1ad2.dev</b></a> | 0x1ad2.dev — personal site and blog of Dennis Bruijn with WebGL heroes, live three.js demos and a new hue per visit |
 
-## Stack
-
-Swift · SwiftUI · Metal · Kotlin · C++ · Rust · Python · TypeScript · React · Node.js · PostgreSQL · Supabase · three.js · Vite
-
-## Elsewhere
-
-[0x1ad2.dev](https://www.0x1ad2.dev) · [KITE Interactive](https://www.kite-interactive.online) · [LinkedIn](https://www.linkedin.com/in/dbbruijn)
-
-Building something and want a second pair of hands? [Say hi](https://www.0x1ad2.dev/contact).
+</details>
