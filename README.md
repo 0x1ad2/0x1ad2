@@ -4,13 +4,20 @@ I’m a software engineering consultant and founder of [KITE Interactive](https:
 
 [Personal site](https://www.0x1ad2.dev) · [LinkedIn](https://www.linkedin.com/in/dbbruijn) · [Work with me](https://www.0x1ad2.dev/contact)
 
-## Where my commits went
+## What I’ve been building
 
-**Crow** took about a third of my commits over these three months. It turns a phone camera into a price guide for trading cards, from Pokémon to Magic.
+<img src="assets/activity.svg" width="100%" alt="My most active repositories by commits over the last three months">
 
-![Top repositories by commits from 21 September to 21 December 2026. Crow 631, developer dashboard 309, price comparison 215, world simulation 109, automation tools 85, action RPG 65, device mirroring 56, flight simulator 52, Wavr 48, KITE Interactive 45. Total of 1,957 commits across 32 repositories.](assets/activity.svg)
+<details>
+<summary><strong>Last 30 days</strong></summary>
+<img src="assets/activity-30.svg" width="100%" alt="My most active repositories over the last 30 days">
+</details>
+<details>
+<summary><strong>Last 7 days</strong></summary>
+<img src="assets/activity-7.svg" width="100%" alt="My most active repositories over the last 7 days">
+</details>
 
-Much of my work is **closed source**, so I’ve described some projects by what they do. This three-month snapshot counts commits I authored on the default branches of my personal repositories.
+<sub>Updated daily · Commits I authored on the default branches of my personal repos, excluding this profile. Much of my work is closed source, so some projects appear by category.</sub>
 
 <details>
 <summary><strong>Explore 16 projects</strong> · Apps, developer tools, music and the web</summary>
