@@ -1,74 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="552" viewBox="0 0 900 552" font-family="Arial, Helvetica, sans-serif">
-    <title>Developer dashboard 265, Price comparison 215, Automation tools 85, Device mirroring 56, Private project B 28, Private project C 24, Montage 23, Private project A 20, Private project E 17, World simulation 6</title>
-    <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#181c36"/><stop offset="1" stop-color="#0b101d"/></linearGradient>
-    <pattern id="grid" width="8" height="16" patternUnits="userSpaceOnUse"><rect width="2" height="16" fill="#12172a"/></pattern>
-    </defs>
-    <rect width="900" height="552" rx="20" fill="url(#bg)"/>
-    <g fill="#f3f5ff">
-    <text x="34" y="40" fill="#70efd0" font-family="monospace" font-size="16" letter-spacing="2">0x1ad2 / COMMIT LOG</text>
-    <text x="865" y="40" text-anchor="end" font-size="17" fill="#bcc5df">14 Dec — 21 Dec 2026</text>
-    <text x="32" y="91" font-size="36" font-weight="bold">746 commits across 12 repos</text>
-    <text x="865" y="89" text-anchor="end" fill="#bcc5df" font-size="16" font-family="monospace">TOP 10</text>
-    <path d="M34 115H866" stroke="#38415c"/>
-    <text x="34" y="154" fill="#9ba8c9" font-size="16" font-family="monospace">01</text>
-    <text x="80" y="154" font-size="20" font-weight="bold">Developer dashboard</text>
-    <rect x="320" y="139" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="139" width="464.0" height="16" rx="4" fill="#70efd0"/>
-    <rect x="320" y="139" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="154" text-anchor="end" font-size="21" font-family="monospace" fill="#70efd0">265</text>
-    <text x="34" y="195" fill="#9ba8c9" font-size="16" font-family="monospace">02</text>
-    <text x="80" y="195" font-size="20" font-weight="bold">Price comparison</text>
-    <rect x="320" y="180" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="180" width="376.5" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="180" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="195" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">215</text>
-    <text x="34" y="236" fill="#9ba8c9" font-size="16" font-family="monospace">03</text>
-    <text x="80" y="236" font-size="20" font-weight="bold">Automation tools</text>
-    <rect x="320" y="221" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="221" width="148.8" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="221" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="236" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">85</text>
-    <text x="34" y="277" fill="#9ba8c9" font-size="16" font-family="monospace">04</text>
-    <text x="80" y="277" font-size="20" font-weight="bold">Device mirroring</text>
-    <rect x="320" y="262" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="262" width="98.1" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="262" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="277" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">56</text>
-    <text x="34" y="318" fill="#9ba8c9" font-size="16" font-family="monospace">05</text>
-    <text x="80" y="318" font-size="20" font-weight="bold">Private project B</text>
-    <rect x="320" y="303" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="303" width="49.0" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="303" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="318" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">28</text>
-    <text x="34" y="359" fill="#9ba8c9" font-size="16" font-family="monospace">06</text>
-    <text x="80" y="359" font-size="20" font-weight="bold">Private project C</text>
-    <rect x="320" y="344" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="344" width="42.0" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="344" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="359" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">24</text>
-    <text x="34" y="400" fill="#9ba8c9" font-size="16" font-family="monospace">07</text>
-    <text x="80" y="400" font-size="20" font-weight="bold">Montage</text>
-    <rect x="320" y="385" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="385" width="40.3" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="385" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="400" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">23</text>
-    <text x="34" y="441" fill="#9ba8c9" font-size="16" font-family="monospace">08</text>
-    <text x="80" y="441" font-size="20" font-weight="bold">Private project A</text>
-    <rect x="320" y="426" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="426" width="35.0" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="426" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="441" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">20</text>
-    <text x="34" y="482" fill="#9ba8c9" font-size="16" font-family="monospace">09</text>
-    <text x="80" y="482" font-size="20" font-weight="bold">Private project E</text>
-    <rect x="320" y="467" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="467" width="29.8" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="467" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="482" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">17</text>
-    <text x="34" y="523" fill="#9ba8c9" font-size="16" font-family="monospace">10</text>
-    <text x="80" y="523" font-size="20" font-weight="bold">World simulation</text>
-    <rect x="320" y="508" width="464" height="16" rx="4" fill="#293049"/>
-    <rect x="320" y="508" width="10.5" height="16" rx="4" fill="#ae9afa"/>
-    <rect x="320" y="508" width="464" height="16" fill="url(#grid)"/>
-    <text x="865" y="523" text-anchor="end" font-size="21" font-family="monospace" fill="#ae9afa">6</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="364" viewBox="0 0 510 364" role="img" font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<title>GitHub activity · Last 7 days</title><desc>Developer dashboard 265, Price comparison 215, Automation tools 85, Device mirroring 56, Private project B 28, Private project C 24, Montage 23, Private project A 20, Private project E 17, World simulation 6</desc>
+<rect x=".5" y=".5" width="509" height="363" rx="5" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="35" text-anchor="start" font-size="18" font-weight="600" fill="#58a6ff">GitHub activity · Last 7 days</text>
+<text x="486" y="34" text-anchor="end" font-size="12" font-weight="400" fill="#a5afbb">14 Dec – 21 Dec 2026</text>
+<text x="25" y="60" text-anchor="start" font-size="14" font-weight="600" fill="#c9d1d9">746 commits across 12 repositories</text>
+<path stroke="#30363d" d="M25 76H485"/>
+<g transform="translate(26 92)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="104" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Developer dashboard</text>
+<text x="325" y="104" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">265</text>
+<g transform="translate(26 117)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="129" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Price comparison</text>
+<text x="325" y="129" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">215</text>
+<g transform="translate(26 142)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="154" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Automation tools</text>
+<text x="325" y="154" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">85</text>
+<g transform="translate(26 167)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="179" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Device mirroring</text>
+<text x="325" y="179" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">56</text>
+<g transform="translate(26 192)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="204" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Private project B</text>
+<text x="325" y="204" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">28</text>
+<g transform="translate(26 217)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="229" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Private project C</text>
+<text x="325" y="229" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">24</text>
+<g transform="translate(26 242)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="254" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Montage</text>
+<text x="325" y="254" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">23</text>
+<g transform="translate(26 267)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="279" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Private project A</text>
+<text x="325" y="279" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">20</text>
+<g transform="translate(26 292)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="304" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">Private project E</text>
+<text x="325" y="304" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">17</text>
+<g transform="translate(26 317)" stroke="#58a6ff" stroke-width="1.35" fill="none" stroke-linejoin="round"><path d="M1 12V2Q1 .5 3 .5H12V10H3C.5 10 .5 14 3 14H5M10 14H12V10"/><path d="M5 3V7M6 12H9V16L7.5 15 6 16Z" fill="#58a6ff" stroke="none"/></g>
+<text x="49" y="329" text-anchor="start" font-size="14" font-weight="400" fill="#c9d1d9">World simulation</text>
+<text x="325" y="329" text-anchor="end" font-size="14" font-weight="700" fill="#c9d1d9">6</text>
+<g transform="translate(421 217) rotate(-90)" fill="none" stroke-width="5"><circle r="44" stroke="#273344"/><circle r="44" stroke="#58a6ff" stroke-linecap="round" stroke-dasharray="273.866 276.460"/></g>
+<text x="421" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#58a6ff">99%</text>
+<text x="421" y="235" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">Top 10</text>
+<text x="421" y="288" text-anchor="middle" font-size="12" font-weight="400" fill="#a5afbb">Share of commits</text>
+</svg>

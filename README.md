@@ -6,15 +6,15 @@ I’m a software engineering consultant and founder of [KITE Interactive](https:
 
 ## What I’ve been building
 
-<img src="assets/activity.svg" width="100%" alt="My most active repositories by commits over the last three months">
+<img src="assets/activity.svg" width="620" alt="My most active repositories by commits over the last three months">
 
 <details>
 <summary><strong>Last 30 days</strong></summary>
-<img src="assets/activity-30.svg" width="100%" alt="My most active repositories over the last 30 days">
+<img src="assets/activity-30.svg" width="620" alt="My most active repositories over the last 30 days">
 </details>
 <details>
 <summary><strong>Last 7 days</strong></summary>
-<img src="assets/activity-7.svg" width="100%" alt="My most active repositories over the last 7 days">
+<img src="assets/activity-7.svg" width="620" alt="My most active repositories over the last 7 days">
 </details>
 
 <sub>Updated daily · Commits I authored on the default branches of my personal repos, excluding this profile. Much of my work is closed source, so some projects appear by category.</sub>
