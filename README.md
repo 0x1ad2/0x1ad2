@@ -1,44 +1,73 @@
-# Hey, I’m Dennis Bruijn
+# Hey, I’m Dennis Bruijn 👋
 
-I’m a software engineering consultant and founder of [KITE Interactive](https://www.kite-interactive.online). I build tools for developers, apps for musicians and collectors, and the occasional flight simulator. I work with AI agents across Swift, Metal and TypeScript.
+🇳🇱 **The Netherlands** · 💻 **Software engineering consultant** · 🪁 **Founder of [KITE Interactive](https://www.kite-interactive.online)**
 
-[Personal site](https://www.0x1ad2.dev) · [LinkedIn](https://www.linkedin.com/in/dbbruijn) · [Work with me](https://www.0x1ad2.dev/contact)
+I build software with AI agents and tools that make those agents more useful. Loupe is a little Mac app that lets me point at a button instead of typing “the other button, a bit further to the left.”
 
-## What I’ve been building
+![Swift](https://img.shields.io/badge/Swift-E84E31?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0062D3?style=flat-square&logo=swift&logoColor=white)
+![Metal](https://img.shields.io/badge/Metal-24292F?style=flat-square&logo=apple&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-357A38?style=flat-square&logo=nodedotjs&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-111111?style=flat-square&logo=threedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-<img src="assets/activity.svg" width="620" alt="My most active repositories by commits over the last three months">
+## 🚀 Start here
+
+- 🐦‍⬛ **Crow** — Scan a trading card with your phone and check its price. Crow supports five games, from Pokémon to Magic.
+- 🔍 **Loupe** — Point at any control on your Mac and send its accessibility details to your coding agent.
+- 🎛️ **Wavr** — Record a loop on your iPhone, layer in synths, and mix a track on your Mac or iPad.
+- 🪷 **Noema** — Play a note in the synth lab and watch a whole world react to the sound.
+- 🪁 **[KITE Interactive](https://www.kite-interactive.online)** — Scroll through a WebGPU film with CRT effects and curling pages.
+
+🔒 Much of my work is closed source. I share what each project does here and link to the ones you can explore.
+
+## 🛠️ More projects
+
+### 🤖 Coding agents & developer tools
+
+- 🧭 **Claudetographer** — Map live Claude Code sessions, follow subagents, and see where the budget goes.
+- ✍️ **Jot** — Write Markdown with inline Claude suggestions and save it straight to an Obsidian vault.
+- 📸 **fetch-screenshots** — Capture every page of a site in light and dark mode with one Playwright command.
+- 🎬 **Montage** — Turn one project config into icons, GIFs, and explainer videos with Remotion.
+
+### 🍎 Mac, iPhone & Apple Watch
+
+- 🖱️ **Halo** — Stack 17 Metal effects on your cursor and tweak the shaders live.
+- 🏠 **Homey** — Find devices on your local network, dim the WiZ lights, and turn up the Denon receiver.
+- ⚡ **VoltWake** — Set alarms and run interval workouts on iPhone and Apple Watch with AlarmKit.
+- 💪 **Muscle Mirror** — Use your Mac camera and Apple Vision to see 22 muscle overlays move with you.
+
+### 🌐 Web apps & experiments
+
+- 🃏 **Card Ledger** — Track trading card purchases and see what that “one last pack” habit costs.
+- 🗓️ **Tempo** — Plan tasks on a Kanban board and block out time for them on the same calendar.
+- 🌈 **[0x1ad2.dev](https://www.0x1ad2.dev)** — My writing and live three.js demos, with a different hue on every visit.
+
+## 📊 GitHub activity
+
+<img src="assets/activity.svg" width="620" alt="My ten most active personal repositories over the last three months">
 
 <details>
-<summary><strong>Last 30 days</strong></summary>
+<summary>📆 <strong>Last 30 days</strong></summary>
 <img src="assets/activity-30.svg" width="620" alt="My most active repositories over the last 30 days">
 </details>
 <details>
-<summary><strong>Last 7 days</strong></summary>
+<summary>🗓️ <strong>Last 7 days</strong></summary>
 <img src="assets/activity-7.svg" width="620" alt="My most active repositories over the last 7 days">
 </details>
 
-<sub>Updated daily · Commits I authored on the default branches of my personal repos, excluding this profile. Much of my work is closed source, so some projects appear by category.</sub>
+<sub>🔄 Updated daily · Counts my commits on the default branches of my personal repos, excluding this profile. Some private projects appear by category.</sub>
 
-<details>
-<summary><strong>Explore 16 projects</strong> · Apps, developer tools, music and the web</summary>
+## ✍️ From my blog
 
-| | Project | Description |
-|:-:|---|---|
-| <img src="assets/crow/icon.png" width="40" height="40" alt="Crow icon"> | <b>🐦‍⬛ Crow</b> | Card scanner and price guide for Magic, Pokémon, Lorcana, One Piece and Yu-Gi-Oh! on iPhone, Android and web |
-| <img src="assets/noema/icon.png" width="40" height="40" alt="Noema icon"> | <b>🪷 Noema</b> | Generative audiovisual studio with audio-reactive worlds and a synth lab for Apple, Android and Windows |
-| <img src="assets/claudetographer/icon.png" width="40" height="40" alt="Claudetographer icon"> | <b>🧭 Claudetographer</b> | Live map of every Claude Code session, subagent, agent team and workflow, with cost and forecasts |
-| <img src="assets/loupe/icon.png" width="40" height="40" alt="Loupe icon"> | <b>🔍 Loupe</b> | macOS menu bar tool that picks any UI element through the Accessibility API and hands it to your coding agent |
-| <img src="assets/jot/icon.png" width="40" height="40" alt="Jot icon"> | <b>✍️ Jot</b> | macOS Markdown notepad with Claude ghost-text autocomplete, one-key rewrites and Obsidian vaults |
-| <img src="assets/fetch-screenshots/icon.png" width="40" height="40" alt="fetch-screenshots icon"> | <b>📸 fetch-screenshots</b> | Playwright CLI that crawls a site and saves full-page light and dark screenshots of every page |
-| <img src="assets/montage/icon.png" width="40" height="40" alt="Montage icon"> | <b>📽️ Montage</b> | Remotion studio that renders icons, GIFs and explainer videos for every 0x1ad2 project from one config |
-| <img src="assets/halo/icon.png" width="40" height="40" alt="Halo icon"> | <b>🖱️ Halo</b> | macOS cursor highlighter with 17 stackable Metal shader effects, custom cursors and a live shader studio |
-| <img src="assets/homey/icon.png" width="40" height="40" alt="Homey icon"> | <b>🏠 Homey</b> | Local-first home control for iPhone, iPad and Mac that maps your LAN and drives WiZ lights and Denon receivers |
-| <img src="assets/voltwake/icon.png" width="40" height="40" alt="VoltWake icon"> | <b>⚡ VoltWake</b> | High-energy alarms, smart wake-ups, timers and interval training for iPhone and Apple Watch with AlarmKit |
-| <img src="assets/muscle-mirror/icon.png" width="40" height="40" alt="Muscle Mirror icon"> | <b>💪 Muscle Mirror</b> | macOS anatomical mirror that tracks your body with Apple Vision and draws 22 live muscle overlays |
-| <img src="assets/wavr/icon.png" width="40" height="40" alt="Wavr icon"> | <b>🎛️ Wavr</b> | Loop-based music studio for Mac, iPhone and iPad to arrange, record, synthesize, mix, perform and export WAV |
-| <img src="assets/tempo/icon.png" width="40" height="40" alt="Tempo icon"> | <b>⏱️ Tempo</b> | Kanban board and calendar time-blocking in one, with two-way sync against simulated Google Calendar and Tasks |
-| <img src="assets/card-ledger/icon.png" width="40" height="40" alt="Card Ledger icon"> | <b>🃏 Card Ledger</b> | Private React dashboard for trading card purchases with ECharts spend charts and an AG Grid order ledger |
-| <img src="assets/kite-website/icon.png" width="40" height="40" alt="KITE Interactive website icon"> | <a href="https://www.kite-interactive.online"><b>🪁 KITE Interactive website</b></a> | KITE Interactive — company website told as a scroll-driven WebGPU film, with CRT shaders and page curls |
-| <img src="assets/0x1ad2-dev/icon.png" width="40" height="40" alt="0x1ad2.dev icon"> | <a href="https://www.0x1ad2.dev"><b>🌈 0x1ad2.dev</b></a> | 0x1ad2.dev — personal site and blog of Dennis Bruijn with WebGL heroes, live three.js demos and a new hue per visit |
+- 🌈 [How I built my website](https://www.0x1ad2.dev/blog/how-i-build-my-website)
+- ⚡ [Build your own CLI with Node.js](https://www.0x1ad2.dev/blog/build-your-own-cli-power-tool-using-nodejs)
+- 🦑 [Test a local development site on physical devices with Squid](https://www.0x1ad2.dev/blog/test-local-environments-on-physical-devices-with-squid)
 
-</details>
+## 🤝 Get in touch
+
+Building a developer tool, bringing an app to the Mac, or figuring out where coding agents fit into your team? [Tell me what you’re working on](https://www.0x1ad2.dev/contact).
+
+🌍 [Website](https://www.0x1ad2.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/dbbruijn) · 🪁 [KITE Interactive](https://www.kite-interactive.online) · 📚 [All posts](https://www.0x1ad2.dev/blog)
