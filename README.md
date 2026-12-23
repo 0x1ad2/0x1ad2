@@ -17,19 +17,28 @@ I build software with AI agents and tools that make those agents more useful. Lo
 
 🔒 Much of my work is closed source. I share what each project does here and link to the ones you can explore.
 
-- 🐦‍⬛ **Crow** — Scan a trading card with your phone and check its price. Crow supports five games, from Pokémon to Magic.
-- 🔍 **Loupe** — Point at any control on your Mac and send its accessibility details to your coding agent.
-- 🧭 **Compass** — Track Claude Code, Codex, and Antigravity sessions across repos, follow subagents, and monitor budgets.
+- 🏔️ **XPLORE** — Explore an open world where you can visit shops, craft gear, and cast spells.
 - 🧠 **Synapse** — Automate Chrome and Mac apps with Codex, Claude Code, and Antigravity.
+- 🪞 **Reflect** — See and control your iPhone, paired Apple Watch, iPad, Android device or AYN Odin from your Mac.
+- 🪟 **Ratio** — Snap and tile Mac windows across displays and Spaces, or describe a layout and let an agent plan it.
+- 📽️ **Montage** — Turn one project config into icons, GIFs, and explainer videos with Remotion.
+- 🔍 **Loupe** — Point at any control on your Mac and send its accessibility details to your coding agent.
 - ✍️ **Jot** — Write Markdown with inline Claude suggestions and save it straight to an Obsidian vault.
-- 🎬 **Montage** — Turn one project config into icons, GIFs, and explainer videos with Remotion.
+- 🏋️ **Flex** — Plan training programs on iPhone and iPad and follow every set on Apple Watch.
+- 📟 **Echo** — Start and resume Claude Code, Codex and Antigravity in a native Mac terminal that shows which tab needs you.
+- 🚀 **Dash** — Open apps, find files, do math, control Spotify and ask Claude from one hotkey on your Mac.
+- 🌈 **[0x1ad2.dev](https://www.0x1ad2.dev)** — My writing and live three.js demos, with a different hue on every visit.
+- 🧭 **Compass** — Track Claude Code, Codex, and Antigravity sessions across repos, follow subagents, and monitor budgets.
+- 🏁 **Dustline** — Race a cockpit towed by two independently controlled engines, then build your own tracks and pods.
+- 🪁 **[KITE Interactive](https://www.kite-interactive.online)** — Scroll through a WebGPU film with CRT effects and curling pages.
+- 🏷️ **goede.deals** — Compare prices of everyday products across Dutch shops, with every price dated. Coming soon.
+
+Also on my bench:
+
+- 🐦‍⬛ **Crow** — Scan a trading card with your phone and check its price. Crow supports five games, from Pokémon to Magic.
 - 🖱️ **Halo** — Stack 17 Metal effects on your cursor and tweak the shaders live.
 - 🏠 **Homey** — Find devices on your local network, dim the WiZ lights, and turn up the Denon receiver.
 - ⚡ **VoltWake** — Set alarms and run interval workouts on iPhone and Apple Watch with AlarmKit.
-- 🏁 **Dustline** — Race a cockpit towed by two independently controlled engines, then build your own tracks and pods.
-- 🏔️ **XPLORE** — Explore an open world where you can visit shops, craft gear, and cast spells.
-- 🪁 **[KITE Interactive](https://www.kite-interactive.online)** — Scroll through a WebGPU film with CRT effects and curling pages.
-- 🌈 **[0x1ad2.dev](https://www.0x1ad2.dev)** — My writing and live three.js demos, with a different hue on every visit.
 
 ## 🤝 Get in touch
 
