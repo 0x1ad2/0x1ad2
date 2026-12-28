@@ -23,7 +23,7 @@ I build software with AI agents and tools that make those agents more useful. Lo
 - 🪟 **Ratio** — Snap and tile Mac windows across displays and Spaces, or describe a layout and let an agent plan it.
 - 📽️ **Montage** — Turn one project config into icons, GIFs, and explainer videos with Remotion.
 - 🔍 **Loupe** — Point at any control on your Mac and send its accessibility details to your coding agent.
-- ✍️ **Jot** — Write Markdown with inline Claude suggestions and save it straight to an Obsidian vault.
+- ✍️ **Jot** — Write Markdown with optional AI suggestions and save it straight to a folder or an Obsidian vault.
 - 🏋️ **Flex** — Plan training programs on iPhone and iPad and follow every set on Apple Watch.
 - 📟 **Echo** — Start and resume Claude Code, Codex and Antigravity in a native Mac terminal that shows which tab needs you.
 - 🚀 **Dash** — Open apps, find files, do math, control Spotify and ask Claude from one hotkey on your Mac.
@@ -35,10 +35,10 @@ I build software with AI agents and tools that make those agents more useful. Lo
 
 Also on my bench:
 
-- 🐦‍⬛ **Crow** — Scan a trading card with your phone and check its price. Crow supports five games, from Pokémon to Magic.
+- 🐦‍⬛ **Crow** — Scan a trading card with your phone and check its price. Crow supports six games, Pokémon and Magic among them.
 - 🖱️ **Halo** — Stack 17 Metal effects on your cursor and tweak the shaders live.
 - 🏠 **Homey** — Find devices on your local network, dim the WiZ lights, and turn up the Denon receiver.
-- ⚡ **VoltWake** — Set alarms and run interval workouts on iPhone and Apple Watch with AlarmKit.
+- ⚡ **Volt** — Set alarms and run interval workouts on iPhone and Apple Watch with AlarmKit.
 
 ## 🤝 Get in touch
 
